@@ -204,4 +204,12 @@ Use published morphs for v1. Defer custom morph creation until the catalogue and
 
 **Consequences.** Maintainers receive voluntary reports with optional counts and app version. Disabling diagnostics clears the session counters. The backup and character schemas remain the same. [Public beta readiness](beta-readiness.md)
 
+## 26. Serve workspace deep links on Vercel
+
+**Context.** A direct request reaches the static host before React Router starts. The Vite build has a single HTML entry point.
+
+**Decision.** Rewrite Help, Morphs, backup import, and the ego path family to `index.html` in [the Vercel configuration](../vercel.json).
+
+**Consequences.** React Router opens the requested screen at its original URL. The static host continues serving existing files and returning 404 for unmatched paths.
+
 See [Architecture](architecture.md) for component boundaries and the [roadmap](../roadmap/roadmap.json) for remaining work.

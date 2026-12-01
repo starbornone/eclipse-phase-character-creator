@@ -1,7 +1,7 @@
 {
   "schema": "name -roadmap/v1",
   "file": "completed",
-  "updatedAt": "2026-11-28T09:49:47+11:00",
+  "updatedAt": "2026-12-01T14:46:35+11:00",
   "project": {
     "key": "eclipse-phase-character-creator",
     "title": "Eclipse Phase 2e Character & Morph Creator",
@@ -159,7 +159,7 @@
       "id": "use-url-based-workspace-routes",
       "title": "Use browser routes for workspace screens",
       "group": "Workspace",
-      "notes": "Added direct URLs for the morph library, backup restore, and ego workflows. Verified direct links, refresh, draft save, Back and Forward, unsaved-edit protection, and recovery for missing pages and egos.",
+      "notes": "Added direct URLs for the morph library, backup restore, and ego workflows. Verified direct links, refresh, draft save, Back and Forward, unsaved-edit protection, and recovery for missing pages and egos. Added Vercel rewrites for Help, Morphs, backup restore, and nested ego links.",
       "completedAt": "2026-11-25T11:48:19+11:00"
     },
     {
